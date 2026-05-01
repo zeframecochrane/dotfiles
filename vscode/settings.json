@@ -1,0 +1,144 @@
+{
+  "editor.fontFamily": "monolisa",
+  "editor.fontLigatures": true,
+  "[python]": {
+    "editor.formatOnType": true,
+    "editor.defaultFormatter": "ms-python.autopep8"
+  },
+  "terminal.integrated.fontFamily": "monospace",
+  "notebook.output.wordWrap": true,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "Ubuntu (WSL)": {
+      "path": "C:\\Windows\\System32\\wsl.exe",
+      "args": ["-d", "Ubuntu"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "python.autoComplete.extraPaths": [
+    "D:/development/mpt_space/venv",
+    "D:/development/mpt_space/venv/Lib/site-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "D:/development/mpt_space/venv",
+    "D:/development/mpt_space/venv/Lib/site-packages"
+  ],
+  "macros.list": {
+    "sshToEC2": [
+      "workbench.action.terminal.new",
+      {
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+          "text": "ssh -i \"C:/Users/russb/Desktop/DeepMaven/Linux_deepmaven_keypair_for_AWS/linux_deepmaven2.pem\" ec2-user@ec2-18-117-9-125.us-east-2.compute.amazonaws.com\n"
+        }
+      }
+    ]
+  },
+  "liveServer.settings.donotVerifyTags": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.port": 5551,
+  "prettier.bracketSameLine": true,
+  "workbench.settings.applyToAllProfiles": ["editor.formatOnSave"],
+  "editor.formatOnType": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "deno.enable": true,
+  "deno.import_map": "./import_map.json",
+  "remote.tunnels.alwaysUpdateCLI": true,
+  "codegraphy.blacklist": [
+    ".vscode",
+    ".git",
+    ".github",
+    "node_modules",
+    ".env",
+    "env",
+    "__pycache__"
+  ],
+  "tailwindCSS.experimental.classRegex": [
+    ["@apply ([^;]*)", "\\s*"]
+  ],
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+  "cline.vsCodeLmModelSelector": {},
+  "editor.codeActionsOnSave": {},
+  "actionButtons": {
+      "defaultColor": "#4CAF50",
+      "loadNpmCommands": false,
+      "reloadButton": "♻️",
+      "commands": [
+        {
+          "name": "Boot Clarify Resume",
+          "color": "#2196f3",
+          "command": "bash /home/russbrewer/development/clarifyresume/infra/up.sh",
+          "singleInstance": true
+        },
+        {
+          "name": "Shutdown Clarify Resume",
+          "color": "#4caf50",
+          "command": "bash /home/russbrewer/development/clarifyresume/infra/down.sh",
+          "singleInstance": true
+        },
+        {
+          "name": "$(diff) Export Git Diff",
+          "color": "#03a9f4",
+          "command": "git diff > git-diff-output.txt",
+          "singleInstance": true
+        },
+        {
+          "name": "📦 Job Done: Rebuild",
+          "color": "#FFD700",
+          "command": "./start-local.sh",
+          "singleInstance": true
+        },
+        {
+          "name": "🪵 Copy Logs Only",
+          "color": "#2196f3",
+          "command": "bash ./log-copy.sh",
+          "singleInstance": true
+        },
+        {
+          "name": "📦 Slim Tree to Clipboard",
+          "color": "#D8BFD8",
+          "command": "tree src -P \"*.js|*.jsx|*.mjs\" -I \"xibo_api_wrappers|node_modules|dist|mailstack-export|old|public|test|uploads|.*\\.test\\.js|js_downloads|.*\\.config\\.js|vite\\.config\\.js|tailwind\\.config\\.js|postcss\\.config\\.js|index\\.html|package(-lock)?\\.json|docker-compose\\.yml|Dockerfile.*|.*\\.env\" --prune --dirsfirst -a -L 4 | tee /tmp/slim_src_tree.txt | xclip -selection clipboard && tail -n 1 /tmp/slim_src_tree.txt && echo \"📦 Slim src/ tree copied to clipboard.\"",
+          "singleInstance": true
+        },
+        {
+          "name": "📦 Build LLM Package (Tree + Code Summary)",
+          "color": "#7FFFD4",
+          "command": "bash ./generate_recursive_package_builder.sh && xclip -selection clipboard < /tmp/selected_package.json && echo \"📋 LLM package copied to clipboard.\"",
+          "singleInstance": true
+        }
+      ]
+    },
+  "makefile.configureOnOpen": true,
+  "prettier.requireConfig": true,
+  "remote.tunnels.access.preventSleep": true,
+  "workbench.startupEditor": "none",
+  "vsicons.dontShowNewVersionMessage": true,
+  "git.confirmSync": false,
+  "liveServer.settings.AdvanceCustomBrowserCmdLine": "",
+  "workbench.colorTheme": "SynthWave '84",
+  "workbench.iconTheme": "vscode-icons",
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.selectedModel": "opus",
+  "window.customTitleBarVisibility": "windowed",
+  "claudeCode.allowDangerouslySkipPermissions": true,
+  "workbench.editorAssociations": {
+    "*.md": "default"
+  }
+}
