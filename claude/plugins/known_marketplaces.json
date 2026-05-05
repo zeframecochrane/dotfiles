@@ -1,0 +1,26 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/home/russbrewer/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-03-10T00:44:30.385Z"
+  },
+  "thedotmack": {
+    "source": {
+      "source": "github",
+      "repo": "thedotmack/claude-mem"
+    },
+    "installLocation": "/home/russbrewer/.claude/plugins/marketplaces/thedotmack",
+    "lastUpdated": "2026-02-06T21:28:48.746Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    },
+    "installLocation": "/home/russbrewer/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-04-08T00:30:41.392Z"
+  }
+}

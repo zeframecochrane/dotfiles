@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ss:*)",
+      "Bash(docker exec n8n-n8n-1 sh -c 'wget -qO- --timeout=5 http://172.18.0.1:4555/current-tab 2>&1 || echo \"\"FAILED\"\"')",
+      "Bash(docker exec:*)",
+      "Bash(journalctl:*)",
+      "Bash(systemctl:*)",
+      "Bash(pgrep:*)",
+      "Bash(ip route:*)",
+      "Read(//home/russbrewer/**)",
+      "Bash(ip -o -4 addr show)",
+      "Bash(curl -s ifconfig.me)",
+      "Bash(curl -s api.ipify.org)",
+      "Bash(lsb_release -d)",
+      "Skill(update-config)"
+    ]
+  }
+}

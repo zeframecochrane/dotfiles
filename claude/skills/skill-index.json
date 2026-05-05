@@ -1,0 +1,590 @@
+{
+  "generated": "2026-04-12T17:12:26.148Z",
+  "totalSkills": 31,
+  "alwaysLoadedCount": 1,
+  "deferredCount": 30,
+  "skills": {
+    "core": {
+      "name": "CORE",
+      "path": "CORE/SKILL.md",
+      "fullDescription": "USE WHEN any session begins OR user asks about identity, response format, contacts, stack preferences, security protocols, or asset management.",
+      "triggers": [
+        "when",
+        "session",
+        "begins",
+        "user",
+        "asks",
+        "about",
+        "identity",
+        "response",
+        "format",
+        "contacts",
+        "stack",
+        "preferences",
+        "security",
+        "protocols",
+        "asset"
+      ],
+      "workflows": [],
+      "tier": "always"
+    },
+    "createskill": {
+      "name": "CreateSkill",
+      "path": "CreateSkill/SKILL.md",
+      "fullDescription": "USE WHEN create skill, new skill, skill structure, canonicalize. SkillSearch('createskill') for docs.",
+      "triggers": [
+        "when",
+        "create",
+        "skill",
+        "skill",
+        "skill",
+        "structure",
+        "canonicalize",
+        "skillsearch",
+        "createskill",
+        "docs"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "askquestionsifunderspecified": {
+      "name": "ask-questions-if-underspecified",
+      "path": "ask-questions-if-underspecified/SKILL.md",
+      "fullDescription": "Use when serious doubts arise.",
+      "triggers": [
+        "when",
+        "serious",
+        "doubts",
+        "arise"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "brainstorming": {
+      "name": "brainstorming",
+      "path": "brainstorming/SKILL.md",
+      "fullDescription": "--- name: brainstorming",
+      "triggers": [
+        "name",
+        "brainstorming"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "clauded3jsskill": {
+      "name": "claude-d3js-skill",
+      "path": "claude-d3js-skill/SKILL.md",
+      "fullDescription": "trigger re-render",
+      "triggers": [
+        "trigger",
+        "render"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "codeql": {
+      "name": "codeql",
+      "path": "codeql/SKILL.md",
+      "fullDescription": "Triggers on \"run codeql\", \"codeql scan\", \"codeql analysis\", \"build",
+      "triggers": [
+        "triggers",
+        "codeql",
+        "codeql",
+        "scan",
+        "codeql",
+        "analysis",
+        "build"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "docx": {
+      "name": "docx",
+      "path": "docx/SKILL.md",
+      "fullDescription": "use when extracting or reorganizing content from .docx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or conver",
+      "triggers": [
+        "when",
+        "extracting",
+        "reorganizing",
+        "content",
+        "from",
+        "docx",
+        "files",
+        "inserting",
+        "replacing",
+        "images",
+        "documents",
+        "performing",
+        "find",
+        "replace",
+        "word"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "executingplans": {
+      "name": "executing-plans",
+      "path": "executing-plans/SKILL.md",
+      "fullDescription": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+      "triggers": [
+        "when",
+        "have",
+        "written",
+        "implementation",
+        "plan",
+        "execute",
+        "separate",
+        "session",
+        "with",
+        "review",
+        "checkpoints"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "frontenddesign": {
+      "name": "frontend-design",
+      "path": "frontend-design/SKILL.md",
+      "fullDescription": "triggering and hover states that surprise.",
+      "triggers": [
+        "triggering",
+        "hover",
+        "states",
+        "that",
+        "surprise"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "insecuredefaults": {
+      "name": "insecure-defaults",
+      "path": "insecure-defaults/SKILL.md",
+      "fullDescription": "Use when auditing security, reviewing config management, or analyzing environment variable handling.\"",
+      "triggers": [
+        "when",
+        "auditing",
+        "security",
+        "reviewing",
+        "config",
+        "management",
+        "analyzing",
+        "environment",
+        "variable",
+        "handling"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "mcpbuilder": {
+      "name": "mcp-builder",
+      "path": "mcp-builder/SKILL.md",
+      "fullDescription": "Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "triggers": [
+        "when",
+        "building",
+        "servers",
+        "integrate",
+        "external",
+        "apis",
+        "services",
+        "whether",
+        "python",
+        "fastmcp",
+        "node",
+        "typescript"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "mutationtesting": {
+      "name": "mutation-testing",
+      "path": "mutation-testing/SKILL.md",
+      "fullDescription": "Use when the user mentions mewt, muton, mutation testing, or wants to configure or optimize a mutation testing campaign.\"",
+      "triggers": [
+        "when",
+        "user",
+        "mentions",
+        "mewt",
+        "muton",
+        "mutation",
+        "testing",
+        "wants",
+        "configure",
+        "optimize",
+        "mutation",
+        "testing",
+        "campaign"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8ncodejavascript": {
+      "name": "n8n-code-javascript",
+      "path": "n8n-code-javascript/SKILL.md",
+      "fullDescription": "Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with dates using DateTime, troubleshooting Code node errors, or choosing between Code n",
+      "triggers": [
+        "when",
+        "writing",
+        "javascript",
+        "using",
+        "input",
+        "json",
+        "node",
+        "syntax",
+        "making",
+        "http",
+        "requests",
+        "with",
+        "helpers",
+        "working",
+        "with"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8ncodepython": {
+      "name": "n8n-code-python",
+      "path": "n8n-code-python/SKILL.md",
+      "fullDescription": "Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Python limitations in n8n Code nodes.",
+      "triggers": [
+        "when",
+        "writing",
+        "python",
+        "using",
+        "_input",
+        "_json",
+        "_node",
+        "syntax",
+        "working",
+        "with",
+        "standard",
+        "library",
+        "need",
+        "understand",
+        "python"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8nexpressionsyntax": {
+      "name": "n8n-expression-syntax",
+      "path": "n8n-expression-syntax/SKILL.md",
+      "fullDescription": "Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, or working with webhook data in workflows.",
+      "triggers": [
+        "when",
+        "writing",
+        "expressions",
+        "using",
+        "syntax",
+        "accessing",
+        "json",
+        "node",
+        "variables",
+        "troubleshooting",
+        "expression",
+        "errors",
+        "working",
+        "with",
+        "webhook"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8nmcptoolsexpert": {
+      "name": "n8n-mcp-tools-expert",
+      "path": "n8n-mcp-tools-expert/SKILL.md",
+      "fullDescription": "Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using any n8n-mcp tool. Provides tool selection guidance, parameter formats, and common patterns.",
+      "triggers": [
+        "when",
+        "searching",
+        "nodes",
+        "validating",
+        "configurations",
+        "accessing",
+        "templates",
+        "managing",
+        "workflows",
+        "using",
+        "tool",
+        "provides",
+        "tool",
+        "selection",
+        "guidance"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8nnodeconfiguration": {
+      "name": "n8n-node-configuration",
+      "path": "n8n-node-configuration/SKILL.md",
+      "fullDescription": "Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node detail levels, or learning common configuration patterns by node type.",
+      "triggers": [
+        "when",
+        "configuring",
+        "nodes",
+        "understanding",
+        "property",
+        "dependencies",
+        "determining",
+        "required",
+        "fields",
+        "choosing",
+        "between",
+        "get_node",
+        "detail",
+        "levels",
+        "learning"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8nvalidationexpert": {
+      "name": "n8n-validation-expert",
+      "path": "n8n-validation-expert/SKILL.md",
+      "fullDescription": "Use when encountering validation errors, validation warnings, false positives, operator structure issues, or need help understanding validation results. Also use when asking about validation profiles,",
+      "triggers": [
+        "when",
+        "encountering",
+        "validation",
+        "errors",
+        "validation",
+        "warnings",
+        "false",
+        "positives",
+        "operator",
+        "structure",
+        "issues",
+        "need",
+        "help",
+        "understanding",
+        "validation"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "n8nworkflowpatterns": {
+      "name": "n8n-workflow-patterns",
+      "path": "n8n-workflow-patterns/SKILL.md",
+      "fullDescription": "Use when building new workflows, designing workflow structure, choosing workflow patterns, planning workflow architecture, or asking about webhook processing, HTTP API integration, database operations",
+      "triggers": [
+        "when",
+        "building",
+        "workflows",
+        "designing",
+        "workflow",
+        "structure",
+        "choosing",
+        "workflow",
+        "patterns",
+        "planning",
+        "workflow",
+        "architecture",
+        "asking",
+        "about",
+        "webhook"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "pdf": {
+      "name": "pdf",
+      "path": "pdf/SKILL.md",
+      "fullDescription": "--- name: pdf",
+      "triggers": [
+        "name"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "propertybasedtesting": {
+      "name": "property-based-testing",
+      "path": "property-based-testing/SKILL.md",
+      "fullDescription": "Use when writing tests, reviewing code with serialization/validation/parsing patterns, designing features, or when property-based testing would provide stronger coverage than example-based tests.",
+      "triggers": [
+        "when",
+        "writing",
+        "tests",
+        "reviewing",
+        "code",
+        "with",
+        "serialization",
+        "validation",
+        "parsing",
+        "patterns",
+        "designing",
+        "features",
+        "when",
+        "property",
+        "based"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "sarifparsing": {
+      "name": "sarif-parsing",
+      "path": "sarif-parsing/SKILL.md",
+      "fullDescription": "Triggers on \"parse sarif\", \"read scan results\", \"aggregate findings\", \"deduplicate",
+      "triggers": [
+        "triggers",
+        "parse",
+        "sarif",
+        "read",
+        "scan",
+        "results",
+        "aggregate",
+        "findings",
+        "deduplicate"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "secondopinion": {
+      "name": "second-opinion",
+      "path": "second-opinion/SKILL.md",
+      "fullDescription": "Use when the user asks for a second opinion, external review, codex review, gemini review, or mentions /second-opinion.\"",
+      "triggers": [
+        "when",
+        "user",
+        "asks",
+        "second",
+        "opinion",
+        "external",
+        "review",
+        "codex",
+        "review",
+        "gemini",
+        "review",
+        "mentions",
+        "second",
+        "opinion"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "semgrep": {
+      "name": "semgrep",
+      "path": "semgrep/SKILL.md",
+      "fullDescription": "Use when asked",
+      "triggers": [
+        "when",
+        "asked"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "strategiccompact": {
+      "name": "strategic-compact",
+      "path": "strategic-compact/SKILL.md",
+      "fullDescription": "triggers at arbitrary points:",
+      "triggers": [
+        "triggers",
+        "arbitrary",
+        "points"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "systematicdebugging": {
+      "name": "systematic-debugging",
+      "path": "systematic-debugging/SKILL.md",
+      "fullDescription": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "triggers": [
+        "when",
+        "encountering",
+        "test",
+        "failure",
+        "unexpected",
+        "behavior",
+        "before",
+        "proposing",
+        "fixes"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "testdrivendevelopment": {
+      "name": "test-driven-development",
+      "path": "test-driven-development/SKILL.md",
+      "fullDescription": "Use when implementing any feature or bugfix, before writing implementation code",
+      "triggers": [
+        "when",
+        "implementing",
+        "feature",
+        "bugfix",
+        "before",
+        "writing",
+        "implementation",
+        "code"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "verificationbeforecompletion": {
+      "name": "verification-before-completion",
+      "path": "verification-before-completion/SKILL.md",
+      "fullDescription": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence",
+      "triggers": [
+        "when",
+        "about",
+        "claim",
+        "work",
+        "complete",
+        "fixed",
+        "passing",
+        "before",
+        "committing",
+        "creating",
+        "requires",
+        "running",
+        "verification",
+        "commands",
+        "confirming"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "webartifactsbuilder": {
+      "name": "web-artifacts-builder",
+      "path": "web-artifacts-builder/SKILL.md",
+      "fullDescription": "--- name: web-artifacts-builder",
+      "triggers": [
+        "name",
+        "artifacts",
+        "builder"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "webapptesting": {
+      "name": "webapp-testing",
+      "path": "webapp-testing/SKILL.md",
+      "fullDescription": "--- name: webapp-testing",
+      "triggers": [
+        "name",
+        "webapp",
+        "testing"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    },
+    "writingplans": {
+      "name": "writing-plans",
+      "path": "writing-plans/SKILL.md",
+      "fullDescription": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "triggers": [
+        "when",
+        "have",
+        "spec",
+        "requirements",
+        "multi",
+        "step",
+        "task",
+        "before",
+        "touching",
+        "code"
+      ],
+      "workflows": [],
+      "tier": "deferred"
+    }
+  }
+}

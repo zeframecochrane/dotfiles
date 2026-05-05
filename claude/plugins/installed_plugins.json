@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "plugins": {
+    "claude-mem@thedotmack": [
+      {
+        "scope": "user",
+        "installPath": "/home/russbrewer/.claude/plugins/cache/thedotmack/claude-mem/9.0.17",
+        "version": "9.0.17",
+        "installedAt": "2026-02-06T21:29:08.888Z",
+        "lastUpdated": "2026-02-06T21:29:08.888Z",
+        "gitCommitSha": "4d91053f8c58efa9c5c4bdd2cc08a13810ba5ff6"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "/home/russbrewer/.claude/plugins/cache/caveman/caveman/a3b255235dab",
+        "version": "a3b255235dab",
+        "installedAt": "2026-04-08T00:30:43.491Z",
+        "lastUpdated": "2026-04-08T00:30:43.491Z",
+        "gitCommitSha": "a3b255235dabab45bbf5186aa233c5faa4c7d761"
+      }
+    ]
+  }
+}
